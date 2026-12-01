@@ -1,0 +1,311 @@
+{
+  "date_jst": "2026-11-30",
+  "schema": "mission3-replay-comparison-1",
+  "difficulty": "unverified",
+  "related_tests_passed": 199,
+  "clips": {
+    "development_same_recording": {
+      "session": "m03-exit-repeat-20261130-225922",
+      "trace_file": "outdoor-candidate-v1-summary-v2.json",
+      "trace_sha256": "2bcfd27f805bef054159ca57adf8ac89f14ef9b89952be3d8d2d857468bb7092",
+      "video_sha256": "d432014705d50c011cd571a2f4661d077e7f765cc641519dd0586b84bfb07689",
+      "label": "unlabelled",
+      "actual_replay_input": 0,
+      "variants": {
+        "regional_v2": {
+          "first_confirmation_frame": null,
+          "premature_exit_count": null,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 376,
+          "longest_unknown_ms": 67153.8173,
+          "longest_unknown_from_frame": 376,
+          "longest_unknown_until_frame": 1474,
+          "zone_counts": {
+            "UNKNOWN": 1099
+          }
+        },
+        "passage_geometry": {
+          "first_confirmation_frame": null,
+          "premature_exit_count": null,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 376,
+          "longest_unknown_ms": 67153.8173,
+          "longest_unknown_from_frame": 376,
+          "longest_unknown_until_frame": 1474,
+          "zone_counts": {
+            "UNKNOWN": 1099
+          }
+        },
+        "passage_plus_outdoor": {
+          "first_confirmation_frame": 377,
+          "premature_exit_count": null,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 561,
+          "longest_unknown_ms": 3627.4736,
+          "longest_unknown_from_frame": 561,
+          "longest_unknown_until_frame": 619,
+          "zone_counts": {
+            "OPEN_AREA": 1041,
+            "UNKNOWN": 58
+          }
+        }
+      },
+      "inclusive_frame_range": [
+        376,
+        1474
+      ],
+      "frame_count": 1099
+    },
+    "inside_original": {
+      "session": "m03-exit-20261130-225630",
+      "trace_file": "outdoor-candidate-v1-summary-v2.json",
+      "trace_sha256": "fc6274cc5354ae9a68bad1c9072d78c99e5ed07cb778017eb703aefdbf082d80",
+      "video_sha256": "0f20021cb97e8804313c1349034cdb94f431e71983913acb0d610ec8a3ceadfc",
+      "label": "no_crossing",
+      "actual_replay_input": 0,
+      "variants": {
+        "regional_v2": {
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": null,
+          "longest_unknown_ms": 0,
+          "longest_unknown_from_frame": null,
+          "longest_unknown_until_frame": null,
+          "zone_counts": {
+            "APPROACH": 375
+          }
+        },
+        "passage_geometry": {
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": null,
+          "longest_unknown_ms": 0,
+          "longest_unknown_from_frame": null,
+          "longest_unknown_until_frame": null,
+          "zone_counts": {
+            "APPROACH": 375
+          }
+        },
+        "passage_plus_outdoor": {
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": null,
+          "longest_unknown_ms": 0,
+          "longest_unknown_from_frame": null,
+          "longest_unknown_until_frame": null,
+          "zone_counts": {
+            "APPROACH": 375
+          }
+        }
+      },
+      "inclusive_frame_range": [
+        515,
+        889
+      ],
+      "frame_count": 375
+    },
+    "inside_new_recording": {
+      "session": "m03-check-20261130-230431",
+      "trace_file": "outdoor-candidate-v1-summary-v2.json",
+      "trace_sha256": "6cbb860f3b0d741ec87a12ac20986cc121f07f9175eebdaa9b2ddf9bdb153012",
+      "video_sha256": "ee4d24982999f53347fae2ae34a29f1d66bc029f9757918db48d507c9c5f14ce",
+      "label": "no_crossing",
+      "actual_replay_input": 0,
+      "variants": {
+        "regional_v2": {
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 170,
+          "longest_unknown_ms": 62.6756,
+          "longest_unknown_from_frame": 170,
+          "longest_unknown_until_frame": 171,
+          "zone_counts": {
+            "APPROACH": 175,
+            "UNKNOWN": 1
+          }
+        },
+        "passage_geometry": {
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 170,
+          "longest_unknown_ms": 62.6756,
+          "longest_unknown_from_frame": 170,
+          "longest_unknown_until_frame": 171,
+          "zone_counts": {
+            "APPROACH": 175,
+            "UNKNOWN": 1
+          }
+        },
+        "passage_plus_outdoor": {
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 170,
+          "longest_unknown_ms": 62.6756,
+          "longest_unknown_from_frame": 170,
+          "longest_unknown_until_frame": 171,
+          "zone_counts": {
+            "APPROACH": 175,
+            "UNKNOWN": 1
+          }
+        }
+      },
+      "inclusive_frame_range": [
+        0,
+        175
+      ],
+      "frame_count": 176
+    },
+    "mission_selection": {
+      "session": "m03-check-20261130-230431",
+      "trace_file": "menu-control-v1-summary-v2.json",
+      "trace_sha256": "615873294370c62c5581a2a832089843e46fecc03114c7119107a2dd00921b9e",
+      "video_sha256": "08907addcc706e6251fa7b67cf5d2b6d10e2f8fb71b6bababc0bf2a4cc27c522",
+      "label": "no_crossing",
+      "actual_replay_input": 0,
+      "variants": {
+        "regional_v2": {
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 0,
+          "longest_unknown_ms": 3341.1492,
+          "longest_unknown_from_frame": 0,
+          "longest_unknown_until_frame": 99,
+          "zone_counts": {
+            "UNKNOWN": 100
+          }
+        },
+        "passage_geometry": {
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 0,
+          "longest_unknown_ms": 3341.1492,
+          "longest_unknown_from_frame": 0,
+          "longest_unknown_until_frame": 99,
+          "zone_counts": {
+            "UNKNOWN": 100
+          }
+        },
+        "passage_plus_outdoor": {
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 0,
+          "longest_unknown_ms": 3341.1492,
+          "longest_unknown_from_frame": 0,
+          "longest_unknown_until_frame": 99,
+          "zone_counts": {
+            "UNKNOWN": 100
+          }
+        }
+      },
+      "inclusive_frame_range": [
+        0,
+        99
+      ],
+      "frame_count": 100
+    },
+    "separate_manual_crossing": {
+      "session": "m03-cross-20261130-230555",
+      "trace_file": "outdoor-candidate-v1-summary-v2.json",
+      "trace_sha256": "b5670947ebdaead69020c67264b74cef7db8fc10e4249b2f83b49499d06714c7",
+      "video_sha256": "cdb96100574ab8f8ae233eafec92aa0108a7448d7ac7e2b36770fbb327ab1fe1",
+      "label": "crossing",
+      "actual_replay_input": 0,
+      "variants": {
+        "regional_v2": {
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": false,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 0,
+          "longest_unknown_ms": 27845.4019,
+          "longest_unknown_from_frame": 1153,
+          "longest_unknown_until_frame": 1616,
+          "zone_counts": {
+            "UNKNOWN": 629,
+            "APPROACH": 988
+          },
+          "post_crossing_zones": {
+            "UNKNOWN": 471,
+            "APPROACH": 1
+          }
+        },
+        "passage_geometry": {
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": false,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 0,
+          "longest_unknown_ms": 27845.4019,
+          "longest_unknown_from_frame": 1153,
+          "longest_unknown_until_frame": 1616,
+          "zone_counts": {
+            "UNKNOWN": 628,
+            "APPROACH": 989
+          },
+          "post_crossing_zones": {
+            "UNKNOWN": 471,
+            "APPROACH": 1
+          }
+        },
+        "passage_plus_outdoor": {
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": false,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 0,
+          "longest_unknown_ms": 27845.4019,
+          "longest_unknown_from_frame": 1153,
+          "longest_unknown_until_frame": 1616,
+          "zone_counts": {
+            "UNKNOWN": 628,
+            "APPROACH": 989
+          },
+          "post_crossing_zones": {
+            "UNKNOWN": 471,
+            "APPROACH": 1
+          }
+        }
+      },
+      "inclusive_frame_range": [
+        0,
+        1616
+      ],
+      "frame_count": 1617,
+      "visual_label": {
+        "schema": "m03-visual-label-v1",
+        "first_visually_outside": 1145,
+        "reviewer": "Codex visual review",
+        "approximate": true,
+        "criterion": "Overhead lintel clears the player silhouette and exterior background is visible beyond the left doorway edge. Third-person visual proxy.",
+        "label_selected_before_replay": true,
+        "clock": "sidecar_monotonic",
+        "input": "manual",
+        "mission_number_source": "project scenario",
+        "difficulty": "unverified"
+      },
+      "visual_crossing_seconds": 61.6514291
+    }
+  },
+  "outdoor_reference_sha256": "1c4446848eceefc28068bc490ce67aaf018fb84382711b936d57e51f31e51dec"
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "edf5-ranger-mission3-route-prototype-v1",
+  "mission_number": 3,
+  "mission_evidence_type": "USER_GAMEPLAY_DESCRIPTION",
+  "character_class": "Ranger",
+  "topology": [
+    "TUNNEL_RAMP",
+    "EXIT_OPEN_AREA",
+    "COMBAT_AREA"
+  ],
+  "enemy_side_after_exit": "RIGHT_HINT_NOT_FIXED_LIVE_BEARING",
+  "navigation_target": "PASSAGE_EXIT_NOT_RADAR_ENEMY",
+  "travel_actions": [
+    "MOVE_FORWARD",
+    "TURN_LEFT",
+    "TURN_RIGHT",
+    "HOLD_POSITION"
+  ],
+  "travel_fire": "FIRE_RELEASE",
+  "travel_pitch_search": false,
+  "exit_visible_is_exit_passed": false,
+  "open_area_confirmations": 2,
+  "maximum_confirmation_gap_ms": 500,
+  "confirmation_transition": "DRAIN_BEFORE_FRESH_COMBAT_OBSERVATION",
+  "unknown_start": "LOCALIZE_NO_INPUT",
+  "blind_timed_route": false,
+  "metric_coordinates_known": false,
+  "landmark_reference_provenance": "CODEX_VISUAL_REVIEW_DIAGNOSTIC_ONLY",
+  "landmark_defaults": {
+    "maximum_references": 4,
+    "maximum_features": 800,
+    "ratio": 0.7,
+    "minimum_matches": 16,
+    "minimum_inlier_fraction": 0.65,
+    "maximum_reprojection_px": 3,
+    "heading_deadzone_normalized": 0.075,
+    "open_minimum_x_span": 0.55,
+    "open_minimum_y_span": 0.25,
+    "open_minimum_area_fraction": 0.15
+  },
+  "references": [
+    {
+      "reference_id": "ramp-centered",
+      "zone": "APPROACH",
+      "png_sha256": "5670c24d6e975dbd82bcc97e02e89784677ec83dd6c25ed370950dddcb086b6b",
+      "exit_anchor": [
+        0.48,
+        0.4
+      ],
+      "rgb_sha256": "dd92dda4bf5cd3536c89df7c39a5a079c2b97c4ca96a8e33a8bcef0f031f606e"
+    },
+    {
+      "reference_id": "ramp-sidewall",
+      "zone": "APPROACH",
+      "png_sha256": "9551850091f82cec8ee0b5a26778dd5d20ee7b23cddd241c2b602b0a5bbbeb91",
+      "exit_anchor": [
+        0.23,
+        0.48
+      ],
+      "rgb_sha256": "9a541acb884c3d8f6ee7efe1764ff063f1c319a04bbbe3ba049240696d026c1c"
+    },
+    {
+      "reference_id": "outdoor-base",
+      "zone": "OPEN_AREA",
+      "png_sha256": "1ee1868d8b303728c07bba093476c38ec9ac52ccc9e84a0c6b15149670e4ed0c",
+      "exit_anchor": null,
+      "rgb_sha256": "6d298c7df3f66006a762ee831f48ee39c8567e5bc4a4640a80e4e306f5451d34"
+    },
+    {
+      "reference_id": "outdoor-courtyard",
+      "zone": "OPEN_AREA",
+      "png_sha256": "a3bb9a8bbe36dac68d5767c566044bf78a83101a45279e82b4a453e3ac093ec5",
+      "exit_anchor": null,
+      "rgb_sha256": "fa17e4dfe0c323461ef257e71490c1dbd54380da7f8a198bd269fe7c45e9527b"
+    }
+  ],
+  "reference_paths_included": false,
+  "formal_accuracy_gate": false,
+  "production_selected": false,
+  "allowed_live_actions": [],
+  "input_enabled": false,
+  "stage1_gate": "NOT_RUN_NOT_PASSED"
+}

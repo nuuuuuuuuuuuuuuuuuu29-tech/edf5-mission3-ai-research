@@ -1,0 +1,162 @@
+{
+  "schema": "mission3-two-view-comparison-v1",
+  "date": "2026-11-30",
+  "related_tests_passed": 200,
+  "reference_sha256": [
+    "1c4446848eceefc28068bc490ce67aaf018fb84382711b936d57e51f31e51dec",
+    "f576df66709429d049575534a97811bca471f00ca810694208005445135f1df1"
+  ],
+  "development_reference_frame": 1178,
+  "development_visual_crossing_frame": 1145,
+  "same_recording_single_view": {
+    "session": "m03-cross-20261130-230555",
+    "frame_range": [
+      0,
+      1616
+    ],
+    "video_sha256": "cdb96100574ab8f8ae233eafec92aa0108a7448d7ac7e2b36770fbb327ab1fe1",
+    "label": "crossing",
+    "crossing_frame": 1145,
+    "summary": {
+      "first_confirmation_frame": null,
+      "premature_exit_count": 0,
+      "crossing_detected": false,
+      "detection_delay_ms": null,
+      "first_unknown_frame": 0,
+      "longest_unknown_ms": 27845.4019,
+      "longest_unknown_from_frame": 1153,
+      "longest_unknown_until_frame": 1616
+    },
+    "zones": {
+      "UNKNOWN": 628,
+      "APPROACH": 989
+    }
+  },
+  "same_recording_two_views": {
+    "session": "m03-cross-20261130-230555",
+    "frame_range": [
+      0,
+      1616
+    ],
+    "video_sha256": "cdb96100574ab8f8ae233eafec92aa0108a7448d7ac7e2b36770fbb327ab1fe1",
+    "label": "crossing",
+    "crossing_frame": 1145,
+    "summary": {
+      "first_confirmation_frame": 1176,
+      "premature_exit_count": 0,
+      "crossing_detected": true,
+      "detection_delay_ms": 1870.9304,
+      "first_unknown_frame": 0,
+      "longest_unknown_ms": 26212.2877,
+      "longest_unknown_from_frame": 1180,
+      "longest_unknown_until_frame": 1616
+    },
+    "zones": {
+      "UNKNOWN": 621,
+      "APPROACH": 989,
+      "OPEN_AREA": 7
+    }
+  },
+  "independent_positive_crossings": 0,
+  "negative_controls": [
+    {
+      "session": "m03-exit-20261130-225630",
+      "frame_range": [
+        515,
+        889
+      ],
+      "video_sha256": "0f20021cb97e8804313c1349034cdb94f431e71983913acb0d610ec8a3ceadfc",
+      "label": "no_crossing",
+      "crossing_frame": null,
+      "summary": {
+        "first_confirmation_frame": null,
+        "premature_exit_count": 0,
+        "crossing_detected": null,
+        "detection_delay_ms": null,
+        "first_unknown_frame": null,
+        "longest_unknown_ms": 0,
+        "longest_unknown_from_frame": null,
+        "longest_unknown_until_frame": null
+      },
+      "zones": {
+        "APPROACH": 375
+      }
+    },
+    {
+      "session": "m03-check-20261130-230431",
+      "frame_range": [
+        0,
+        175
+      ],
+      "video_sha256": "ee4d24982999f53347fae2ae34a29f1d66bc029f9757918db48d507c9c5f14ce",
+      "label": "no_crossing",
+      "crossing_frame": null,
+      "summary": {
+        "first_confirmation_frame": null,
+        "premature_exit_count": 0,
+        "crossing_detected": null,
+        "detection_delay_ms": null,
+        "first_unknown_frame": 170,
+        "longest_unknown_ms": 62.6756,
+        "longest_unknown_from_frame": 170,
+        "longest_unknown_until_frame": 171
+      },
+      "zones": {
+        "APPROACH": 175,
+        "UNKNOWN": 1
+      }
+    },
+    {
+      "session": "m03-viewcheck-20261130-231227",
+      "frame_range": [
+        0,
+        93
+      ],
+      "video_sha256": "f408c5b8a2fa631bb5dc4ca29452b5bf12eff8cd7ff296643bc0b69742cf781d",
+      "label": "no_crossing",
+      "crossing_frame": null,
+      "summary": {
+        "first_confirmation_frame": null,
+        "premature_exit_count": 0,
+        "crossing_detected": null,
+        "detection_delay_ms": null,
+        "first_unknown_frame": 0,
+        "longest_unknown_ms": 5988.8773,
+        "longest_unknown_from_frame": 0,
+        "longest_unknown_until_frame": 93
+      },
+      "zones": {
+        "UNKNOWN": 94
+      }
+    },
+    {
+      "session": "m03-twoview-trial-20261130-231439",
+      "frame_range": [
+        2509,
+        2879
+      ],
+      "video_sha256": "1dbd8df8556942227cde047a56398f4971aa4b3eb2bea375e507f668eada825b",
+      "label": "no_crossing",
+      "crossing_frame": null,
+      "summary": {
+        "first_confirmation_frame": null,
+        "premature_exit_count": 0,
+        "crossing_detected": null,
+        "detection_delay_ms": null,
+        "first_unknown_frame": null,
+        "longest_unknown_ms": 0,
+        "longest_unknown_from_frame": null,
+        "longest_unknown_until_frame": null
+      },
+      "zones": {
+        "APPROACH": 371
+      }
+    }
+  ],
+  "rejected_spatial_extent_1180_to_1616": {
+    "width": 1,
+    "height": 344,
+    "height,area": 74,
+    "width,height,area": 18
+  }
+}

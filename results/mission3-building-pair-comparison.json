@@ -1,0 +1,259 @@
+{
+  "schema": "mission3-building-pair-comparison-v1",
+  "tests_passed": 201,
+  "reference_source": "m03-cross-20261130-230555 frame 1178 (development)",
+  "method": "warehouse and light-pole grayscale templates with common scale and displacement, as fallback",
+  "recordings": [
+    {
+      "session": "m03-building-20261130-232028",
+      "video_sha256": "06e59f481a8ff0a7feb33bab7b6819661e60d420a695ef2b548f02f39d65a169",
+      "label": "no_crossing",
+      "crossing_frame": null,
+      "variants": {
+        "passage_plus_outdoor": {
+          "zone_counts": {
+            "APPROACH": 235
+          },
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": null,
+          "longest_unknown_ms": 0,
+          "longest_unknown_from_frame": null,
+          "longest_unknown_until_frame": null
+        },
+        "passage_plus_building_pair": {
+          "zone_counts": {
+            "APPROACH": 235
+          },
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": null,
+          "longest_unknown_ms": 0,
+          "longest_unknown_from_frame": null,
+          "longest_unknown_until_frame": null
+        }
+      },
+      "reference_hashes": [
+        "1c4446848eceefc28068bc490ce67aaf018fb84382711b936d57e51f31e51dec",
+        "f576df66709429d049575534a97811bca471f00ca810694208005445135f1df1"
+      ],
+      "annotated_reference_sha256": "f576df66709429d049575534a97811bca471f00ca810694208005445135f1df1",
+      "range": [
+        1260,
+        1494
+      ],
+      "max_gap_ms": 67.4819,
+      "gaps_over_500ms": 0
+    },
+    {
+      "session": "m03-cross-20261130-230555",
+      "video_sha256": "cdb96100574ab8f8ae233eafec92aa0108a7448d7ac7e2b36770fbb327ab1fe1",
+      "label": "crossing",
+      "crossing_frame": 1145,
+      "variants": {
+        "passage_plus_outdoor": {
+          "zone_counts": {
+            "APPROACH": 61,
+            "UNKNOWN": 539,
+            "OPEN_AREA": 7
+          },
+          "first_confirmation_frame": 1176,
+          "premature_exit_count": 0,
+          "crossing_detected": true,
+          "detection_delay_ms": 1870.9304,
+          "first_unknown_frame": 1068,
+          "longest_unknown_ms": 26212.2877,
+          "longest_unknown_from_frame": 1180,
+          "longest_unknown_until_frame": 1616,
+          "post_crossing_counts": {
+            "UNKNOWN": 464,
+            "APPROACH": 1,
+            "OPEN_AREA": 7
+          }
+        },
+        "passage_plus_building_pair": {
+          "zone_counts": {
+            "APPROACH": 61,
+            "UNKNOWN": 198,
+            "OPEN_AREA": 348
+          },
+          "first_confirmation_frame": 1171,
+          "premature_exit_count": 0,
+          "crossing_detected": true,
+          "detection_delay_ms": 1558.3806,
+          "first_unknown_frame": 1068,
+          "longest_unknown_ms": 5578.5192,
+          "longest_unknown_from_frame": 1412,
+          "longest_unknown_until_frame": 1507,
+          "post_crossing_counts": {
+            "UNKNOWN": 123,
+            "APPROACH": 1,
+            "OPEN_AREA": 348
+          }
+        }
+      },
+      "evaluation_role": "development",
+      "reference_hashes": [
+        "1c4446848eceefc28068bc490ce67aaf018fb84382711b936d57e51f31e51dec",
+        "f576df66709429d049575534a97811bca471f00ca810694208005445135f1df1"
+      ],
+      "annotated_reference_sha256": "f576df66709429d049575534a97811bca471f00ca810694208005445135f1df1",
+      "range": [
+        1010,
+        1616
+      ],
+      "max_gap_ms": 67.6688,
+      "gaps_over_500ms": 0
+    },
+    {
+      "session": "m03-exit-repeat-20261130-225922",
+      "video_sha256": "d432014705d50c011cd571a2f4661d077e7f765cc641519dd0586b84bfb07689",
+      "label": "unlabelled",
+      "crossing_frame": null,
+      "variants": {
+        "passage_plus_outdoor": {
+          "zone_counts": {
+            "OPEN_AREA": 322,
+            "UNKNOWN": 58
+          },
+          "first_confirmation_frame": 377,
+          "premature_exit_count": null,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 561,
+          "longest_unknown_ms": 3627.4736,
+          "longest_unknown_from_frame": 561,
+          "longest_unknown_until_frame": 619
+        },
+        "passage_plus_building_pair": {
+          "zone_counts": {
+            "OPEN_AREA": 322,
+            "UNKNOWN": 58
+          },
+          "first_confirmation_frame": 377,
+          "premature_exit_count": null,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 561,
+          "longest_unknown_ms": 3627.4736,
+          "longest_unknown_from_frame": 561,
+          "longest_unknown_until_frame": 619
+        }
+      },
+      "reference_hashes": [
+        "1c4446848eceefc28068bc490ce67aaf018fb84382711b936d57e51f31e51dec",
+        "f576df66709429d049575534a97811bca471f00ca810694208005445135f1df1"
+      ],
+      "annotated_reference_sha256": "f576df66709429d049575534a97811bca471f00ca810694208005445135f1df1",
+      "range": [
+        376,
+        755
+      ],
+      "max_gap_ms": 69.4623,
+      "gaps_over_500ms": 0
+    },
+    {
+      "session": "m03-pair-eval-20261201-201002",
+      "video_sha256": "f678a6981a7179dc9de47a1004776d9ec35e05b735adf594cfc3deb90f1219b8",
+      "label": "crossing",
+      "crossing_frame": 234,
+      "variants": {
+        "passage_plus_outdoor": {
+          "zone_counts": {
+            "APPROACH": 96,
+            "UNKNOWN": 1589
+          },
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": false,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 154,
+          "longest_unknown_ms": 83452.3721,
+          "longest_unknown_from_frame": 195,
+          "longest_unknown_until_frame": 1752,
+          "post_crossing_counts": {
+            "UNKNOWN": 1519
+          }
+        },
+        "passage_plus_building_pair": {
+          "zone_counts": {
+            "APPROACH": 96,
+            "UNKNOWN": 1589
+          },
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": false,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 154,
+          "longest_unknown_ms": 83452.3721,
+          "longest_unknown_from_frame": 195,
+          "longest_unknown_until_frame": 1752,
+          "post_crossing_counts": {
+            "UNKNOWN": 1519
+          }
+        }
+      },
+      "evaluation_role": "separate recording with unchanged references",
+      "reference_hashes": [
+        "1c4446848eceefc28068bc490ce67aaf018fb84382711b936d57e51f31e51dec",
+        "f576df66709429d049575534a97811bca471f00ca810694208005445135f1df1"
+      ],
+      "annotated_reference_sha256": "f576df66709429d049575534a97811bca471f00ca810694208005445135f1df1",
+      "range": [
+        68,
+        1752
+      ],
+      "max_gap_ms": 2034.3061,
+      "gaps_over_500ms": 3
+    },
+    {
+      "session": "m03-viewcheck-20261130-231227",
+      "video_sha256": "f408c5b8a2fa631bb5dc4ca29452b5bf12eff8cd7ff296643bc0b69742cf781d",
+      "label": "no_crossing",
+      "crossing_frame": null,
+      "variants": {
+        "passage_plus_outdoor": {
+          "zone_counts": {
+            "UNKNOWN": 94
+          },
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 0,
+          "longest_unknown_ms": 5988.8773,
+          "longest_unknown_from_frame": 0,
+          "longest_unknown_until_frame": 93
+        },
+        "passage_plus_building_pair": {
+          "zone_counts": {
+            "UNKNOWN": 94
+          },
+          "first_confirmation_frame": null,
+          "premature_exit_count": 0,
+          "crossing_detected": null,
+          "detection_delay_ms": null,
+          "first_unknown_frame": 0,
+          "longest_unknown_ms": 5988.8773,
+          "longest_unknown_from_frame": 0,
+          "longest_unknown_until_frame": 93
+        }
+      },
+      "reference_hashes": [
+        "1c4446848eceefc28068bc490ce67aaf018fb84382711b936d57e51f31e51dec",
+        "f576df66709429d049575534a97811bca471f00ca810694208005445135f1df1"
+      ],
+      "annotated_reference_sha256": "f576df66709429d049575534a97811bca471f00ca810694208005445135f1df1",
+      "range": [
+        0,
+        93
+      ],
+      "max_gap_ms": 255.231,
+      "gaps_over_500ms": 0
+    }
+  ]
+}
